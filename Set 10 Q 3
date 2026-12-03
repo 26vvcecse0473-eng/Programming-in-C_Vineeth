@@ -1,1 +1,28 @@
-
+#include <stdio.h>
+int main()
+{
+int r, c, i, j, max, a[50][50];
+printf("Enter row and column size\n");
+scanf("%d %d", &r, &c);
+printf("Enter elements of matrix A:\n");
+for (i = 0; i < r; i++)
+{
+for (j = 0; j < c; j++)
+{
+scanf("%d", &a[i][j]);
+}
+}
+for (i = 0; i < r; i++)
+{
+max = a[i][0];
+for (j = 1; j < c; j++)
+{
+if (a[i][j] > max)
+{
+max = a[i][j];
+}
+}
+printf("%d\n", max);
+}
+return 0;
+}
